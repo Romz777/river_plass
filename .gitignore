@@ -1,0 +1,33 @@
+# Ignore virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore all ML model files
+*.pkl
+*.joblib
+*.sav
+*.h5
+*.pt
+*.pth
+*.tflite
+
+# Ignore large CSVs (over 50MB)
+*.csv
+
+# Ignore large data directories (if any)
+data/
+datasets/
+
+# Ignore notebook junk
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
