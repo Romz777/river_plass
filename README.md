@@ -140,7 +140,21 @@ streamlit run india_dashboard.py
 - **Map Visualization**: Interactive map with color-coded circles
 - **Download**: CSV and GeoJSON export
 
-### 5. Manual Prediction App
+### 5. Discount Optimization Dashboard
+
+Mars-themed Streamlit dashboard for pricing and discount strategy analysis:
+
+```bash
+streamlit run discount_dashboard.py
+```
+
+**Features:**
+- Synthetic SKU portfolio with intentional edge cases for data-quality checks
+- Scenario presets for margin defense, inventory clearance, balanced growth, and premium posture
+- Demand-elasticity simulation, optimized discounts, revenue/profit uplift, and risk scoring
+- Portfolio efficient frontier, category/region heatmaps, product-level action plans, and CSV exports
+
+### 6. Manual Prediction App
 
 Standalone app for manual input predictions:
 
@@ -180,6 +194,7 @@ streamlit run manual_predict_app.py
 ├── train_models.py             # Train ML models
 ├── predict_live.py             # Real-time predictions
 ├── india_dashboard.py          # Main Streamlit dashboard
+├── discount_dashboard.py       # Mars discount optimization dashboard
 ├── manual_predict_app.py       # Manual prediction app
 ├── requirements.txt            # Python dependencies
 ├── README.md                   # This file
